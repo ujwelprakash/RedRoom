@@ -250,17 +250,12 @@ button {
 
 .hero-content {
   position: absolute;
-
-  top: 53%;
+  top: calc(50% + 60px);
   left: 8%;
-
   transform: translateY(-50%);
-
+  width: 85%;
+  max-width: 900px;
   z-index: 2;
-
-  width: min(1100px, 88%);
-
-  text-align: left;
 }
 
 /* EYEBROW */
