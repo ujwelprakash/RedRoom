@@ -51,15 +51,17 @@ export default function Footer() {
             <a href="mailto:Picturesredroom@gmail.com">
               Picturesredroom@gmail.com
             </a>
-            <a href="tel:+918921261393">
-              +91 89212 61393
-            </a>
+            <a href="tel:+918921261393">+91 89212 61393</a>
           </div>
 
           <div className="footer-column footer-reveal">
             <h4>FOLLOW</h4>
-            <a href="#" target="_blank" rel="noreferrer">Instagram ↗</a>
-            <a href="#" target="_blank" rel="noreferrer">YouTube ↗</a>
+            <a href="#" target="_blank" rel="noreferrer">
+              Instagram ↗
+            </a>
+            <a href="#" target="_blank" rel="noreferrer">
+              YouTube ↗
+            </a>
           </div>
 
           <div className="footer-column footer-reveal">
@@ -72,9 +74,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom footer-reveal">
-          <p>
-            © {new Date().getFullYear()} Redroom Pictures. All rights reserved.
-          </p>
+          <p>© 2026 Redroom Pictures. All rights reserved.</p>
 
           <a href="#home" className="back-to-top">
             Back to top <span>↑</span>
