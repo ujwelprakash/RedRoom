@@ -150,7 +150,7 @@ function useVideoTexture(src: string, active: boolean) {
     const video = document.createElement("video");
 
     video.crossOrigin = "anonymous";
-    video.muted = true;
+    video.muted = false;
     video.loop = true;
     video.playsInline = true;
     video.preload = "auto";
