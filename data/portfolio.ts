@@ -4,7 +4,7 @@ export const portfolioItems = [
     title: "Product Photography",
     category: "Product Shoots",
     type: "image",
-    image: "/portfolio/images/product-shoot-01.webp",
+    image: "/portfolio/images/POSTER/POSTER14.jpeg",
     featured: true,
   },
   {
@@ -12,7 +12,7 @@ export const portfolioItems = [
     title: "Brand Campaign",
     category: "Brand Campaigns",
     type: "image",
-    image: "/portfolio/images/brand-campaign-01.webp",
+    image: "/portfolio/images/POSTER/POSTER5.jpeg",
     featured: true,
   },
   {
@@ -20,7 +20,7 @@ export const portfolioItems = [
     title: "Creative Production",
     category: "Ad Films",
     type: "image",
-    image: "/portfolio/images/ad-film-01.webp",
+    image: "/portfolio/images/POSTER/POSTER6.jpeg",
     featured: false,
   },
   {
@@ -28,7 +28,7 @@ export const portfolioItems = [
     title: "Event Coverage",
     category: "Events",
     type: "image",
-    image: "/portfolio/images/event-shoot-01.webp",
+    image: "/portfolio/images/POSTER/POSTER8.jpeg",
     featured: false,
   },
   {
@@ -36,7 +36,7 @@ export const portfolioItems = [
     title: "Creative Production",
     category: "Ad Films",
     type: "image",
-    image: "/portfolio/images/ad-film-01.webp",
+    image: "/portfolio/images/POSTER/POSTER9.jpeg",
     featured: false,
   },
   {
@@ -44,7 +44,7 @@ export const portfolioItems = [
     title: "Event Coverage",
     category: "Events",
     type: "image",
-    image: "/portfolio/images/event-shoot-01.webp",
+    image: "/portfolio/images/POSTER/POSTER16.jpeg",
     featured: false,
   },
 ];

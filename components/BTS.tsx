@@ -7,27 +7,27 @@ import { useEffect, useRef, useState } from "react";
 const btsItems = [
   {
     title: "Behind the Scenes",
-    image: "/portfolio/images/IMG_6108.JPG.webp",
+    image: "/portfolio/images/POSTER/POSTER2.jpeg",
     slug: "behind-the-scenes",
   },
   {
     title: "Creative Production",
-    image: "/portfolio/images/IMG_6109.JPG (1).webp",
+    image: "/portfolio/images/POSTER/POSTER15.jpeg",
     slug: "creative-production",
   },
   {
     title: "On Set Moments",
-    image: "/portfolio/images/IMG_6111.JPG.webp",
+    image: "/portfolio/images/POSTER/POSTER16.jpeg",
     slug: "on-set-moments",
   },
   {
     title: "Our Process",
-    image: "/portfolio/images/event-shoot-01.webp",
+    image: "/portfolio/images/POSTER/POSTER9.jpeg",
     slug: "our-process",
   },
   {
     title: "The Crew",
-    image: "/portfolio/images/event-shoot-02.webp",
+    image: "/portfolio/images/POSTER/POSTER10.jpeg",
     slug: "the-crew",
   },
 ];

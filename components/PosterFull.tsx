@@ -4,18 +4,18 @@ import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const posters = [
-  "/portfolio/images/POSTER/MUBARAK.JPEG",
-  "/portfolio/images/POSTER/POSTER2.JPEG",
-  "/portfolio/images/POSTER/POSTER3.JPEG",
-  "/portfolio/images/POSTER/POSTER4.JPEG",
-  "/portfolio/images/POSTER/POSTER5.JPEG",
-  "/portfolio/images/POSTER/POSTER6.JPEG",
-  "/portfolio/images/POSTER/POSTER7.JPEG",
-  "/portfolio/images/POSTER/POSTER8.JPEG",
-  "/portfolio/images/POSTER/POSTER9.JPEG",
-  "/portfolio/images/POSTER/POSTER10.JPEG",
-  "/portfolio/images/POSTER/POSTER11.JPEG",
-  "/portfolio/images/POSTER/POSTER12.JPEG",
+  "/portfolio/images/POSTER/MUBARAK.jpeg",
+  "/portfolio/images/POSTER/POSTER2.jpeg",
+  "/portfolio/images/POSTER/POSTER3.jpeg",
+  "/portfolio/images/POSTER/POSTER4.jpeg",
+  "/portfolio/images/POSTER/POSTER5.jpeg",
+  "/portfolio/images/POSTER/POSTER6.jpeg",
+  "/portfolio/images/POSTER/POSTER7.jpeg",
+  "/portfolio/images/POSTER/POSTER8.jpeg",
+  "/portfolio/images/POSTER/POSTER9.jpeg",
+  "/portfolio/images/POSTER/POSTER10.jpeg",
+  "/portfolio/images/POSTER/POSTER11.jpeg",
+  "/portfolio/images/POSTER/POSTER12.jpeg",
 ];
 
 const mod = (n: number, m: number) => ((n % m) + m) % m;
