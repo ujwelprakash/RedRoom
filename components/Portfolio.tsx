@@ -1,8 +1,8 @@
-
 "use client";
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { portfolioItems } from "../data/portfolio";
 
 export default function Portfolio() {
@@ -20,7 +20,6 @@ export default function Portfolio() {
 
   return (
     <section className="portfolio section" id="work">
-      {/* HEADING */}
       <div className="portfolio-heading">
         <p className="portfolio-label">FEATURED WORK</p>
 
@@ -31,11 +30,11 @@ export default function Portfolio() {
         </h2>
       </div>
 
-      {/* CATEGORY FILTERS */}
       <div className="portfolio-filters">
         {categories.map((category) => (
           <button
             key={category}
+            type="button"
             onClick={() => setActiveCategory(category)}
             className={activeCategory === category ? "active" : ""}
           >
@@ -44,12 +43,13 @@ export default function Portfolio() {
         ))}
       </div>
 
-      {/* PORTFOLIO GRID */}
       <div className="portfolio-grid">
         {filteredItems.map((item, index) => (
-          <article
+          <Link
+            href="/VideosSection"
             className={`portfolio-card portfolio-card-${index % 6}`}
             key={item.id}
+            aria-label={`View videos for ${item.title}`}
           >
             <div className="portfolio-image">
               <Image
@@ -65,7 +65,7 @@ export default function Portfolio() {
               <h3>{item.title}</h3>
               <span>{item.category}</span>
             </div>
-          </article>
+          </Link>
         ))}
       </div>
     </section>

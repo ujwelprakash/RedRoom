@@ -63,16 +63,18 @@ export default function Services() {
           <article className="service-card" key={group.title}>
             <h3>{group.title}</h3>
 
-            <p className="service-description">{group.description}</p>
-
-            <div className="service-list">
+            <ul className="service-list">
               {group.services.map((service) => (
-                <div className="service-item" key={service}>
+                <li className="service-item" key={service}>
                   <span>{service}</span>
-                  <span className="service-arrow">↗</span>
-                </div>
+                  <span className="service-arrow" aria-hidden="true">
+                    ↗
+                  </span>
+                </li>
               ))}
-            </div>
+            </ul>
+
+            <p className="service-description">{group.description}</p>
           </article>
         ))}
       </div>

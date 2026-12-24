@@ -1,9 +1,10 @@
 import Portfolio from "../components/Portfolio";
 import Services from "../components/Services";
-import Videos from "../components/Videos";
+
 import BrandCarousel from "../components/BrandCarousel";
 import Footer from "../components/Footer";
 import Contact from "../components/Contact";
+import BTS from "../components/BTS";
 
 export default function Home() {
   return (
@@ -21,7 +22,7 @@ export default function Home() {
             preload="auto"
           >
             <source
-              src="/portfolio/videos/hero-background.mp4"
+              src="/portfolio/videos/VIDEO15.mp4"
               type="video/mp4"
             />
           </video>
@@ -62,15 +63,16 @@ export default function Home() {
       </div>
       {/* PORTFOLIO */}
       <Portfolio />
+      <BTS />
       {/* SERVICES */}
       <Services />
 
       {/* VIDEOS */}
-      <Videos />
-<Contact/>
+     
+      <Contact />
 
       {/* FOOTER */}
-      <Footer/>
+      <Footer />
     </main>
   );
 }
